@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    }
+
+    html{
+            scroll-behavior: smooth;
+    }
+
+    body{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(Green, rgb(232, 211, 211));
+padding: 10px;
+        margin: 15px auto;
+    }
+
+    header{
+        background-image: url(newouput/Green\ and\ Black\ Matcha\ Milk\ Tea\ Logo.png);
+        text-align: center;
+        background: linear-gradient(Green, rgb(232, 211, 211));
+    }
+    header h1{
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     font-size: 36px;
+     
+    }
+
+    img{
+        width: 230px;
+        height: 230px;
+        border-radius: 100%;
+        box-shadow: 0 5px 4px white;
+    }
+
+    .img1{
+        border-radius: 10px;
+        border: 2px solid green;
+
+    }
+    .img1:hover{
+        transform: translate(-20 -20);
+    }
+
+    nav{
+        background: rgb(8, 147, 8);
+        text-align: center;
+        padding: 15px;
+        position: sticky;
+        top:0;
+        z-index: 1000;
+    }
+    nav ul,li{
+        display: inline;
+        margin: 0 20px;
+        list-style: none;
+    }
+    nav a{
+        color:white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover{
+        color: darkgreen;
+    }
+     .container{
+        margin: 20px auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        display: flex;
+        gap: 25px;
+
+     }
+
+    .card{
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 2px 5px rgb(133, 231, 133);
+        width: 245px auto;
+        padding: 20px;
+        margin: 5px auto;
+        
+    }
+
+    h2{
+        text-align: center;
+    }
+    table{
+        width: 80%;
+        margin: 10px auto;
+        border-collapse: collapse;
+    }
+    table, th, td{
+        border: 2px solid green;
+    }
+
+    th{
+        background-color: green;
+        color: white;
+        padding: 15px;
+    }
+
+    td{
+padding: 15px;
+text-align: center;
+
+    }
+
+    button{
+        border-radius: 10px;
+        border: 1px solid white;
+        background-color: rgb(9, 60, 9);
+        color: white;
+        padding: 10px;
+        margin: 3px auto;
+    }
+
+    footer{
+        padding: 20px;
+        color: white;
+        background-color: green;
+        text-align: center;
+    }
+    
+
+    </style>
+</head>
+<body>
+<header>
+    <img src="newouput/Green and Black Matcha Milk Tea Logo.png">
+    <h1>Dandan Milktea Shop</h1>
+</header>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="">Menu</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="">Contact</a></li>
+</ul>
+</nav>
+
+<div class="card">
+<h2 id="home">Home</h2>
+<h4>Hello! Welcome to our Milktea Shop</h4>
+<br>
+<p>Welcome to our Milk tea Shop, Where every cup is made with care and every customer is treated like family.</p>
+<br>
+<p><b>Best Seller</b></p>
+<ul>
+<li>Matcha</li>
+<li>Taro</li>
+<li>Vanila</li>
+<li>Chocolate</li>
+<li>Cookies</li>
+</ul>
+</div>
+<br>
+
+<div class="card">
+<h2 id="about">About</h2>
+<h4>Shop History</h4>
+<p>Dandan Milk Tea Shop was estabished in 2026 with goal serving delicious, high-quality, and affordable milk tea to the community. 
+  What started as a small shop ha grown into a favorite destinstion fo students,families,and friends who enjoy refreshing drinks.
+</p><br>
+<h4>Mission</h4>
+<p>Our mission is to provide refreshing, high-quality milk tea and bevegaes at affordable service in a clean</p>
+<br>
+ 
+<h4>Vision</h4>
+<p>Our vision is to beacome one of the most trusted and loved milk tea shops</p>
+<br>
+
+<h4>Opening Hour</h4>
+<p>Monday: 9:00 AM - 6:00 PM</p>
+<p>Tuesday: 9:00 AM - 6:00 PM</p>
+<p>Wednesday: 9:00 AM - 6:00 PM</p>
+<p>Thursday: 9:00 AM - 6:00 PM</p>
+</div>
+<br>
+
+<div class="card">
+<h2 id="menu">Menu</h2>
+
+<table border="2px">
+<tr>
+<th>Images</th>
+<th>flavor</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td><img src="newouput/cha.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/cha.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/cha.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/cha.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/gege.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/hehe.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/straberry.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/taro.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/cokkies.jpg"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/chco.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+
+<tr>
+<td><img src="newouput/taro.webp"></td>
+<td>Matcha</td>
+<td>60</td>
+</tr>
+</table>
+</div>
+<br>
+
+
+<div class="card">
+<h2 id="gallery">Gallery</h2>
+<br>
+
+<img src="newouput/cha.webp" class="img1">
+
+<img src="newouput/gege.webp" class="img1">
+
+<img src="newouput/bebe.webp" class="img1">
+
+<img src="newouput/taro.webp" class="img1">
+
+<img src="newouput/hehe.webp" class="img1">
+
+<img src="newouput/vanila.webp" class="img1">
+
+<img src="newouput/straberry.webp" class="img1">
+
+<img src="newouput/hihi.webp" class="img1">
+
+<img src="newouput/cokkies.jpg" class="img1">
+
+<img src="newouput/chco.webp" class="img1">
+</h2>
+</div>
+
+<section class="containers">
+<div class="card">
+<form>
+<h2 id="contact">Contact</h2>
+<input type="name" id="name" placeholder="Please Enter Your Name.." required>
+
+
+<input type="email" id="email" placeholder="Enter Email" required>
+
+
+<input type="number" id="number" placeholder="Enter Nummber" required>
+<button onclick="textName()">CLICK</button>
+<button onclick="nameText()">CLICK</button>
+
+<p id="result">....</p>
+</form>
+</div>
+</section>
+</section>
+
+<footer>&copy;Milktea Shop.2026</footer>
+
+
+<script>
+
+    function textName(){
+        let name = document.getElementById("name").value;
+
+    }
+
+
+
+
+    function nameText(){
+        let name = localStorage.getItem("name");
+        let email = localStorage.getItem("email");
+        let number = localStorage.getItem("number");
+    
+        document.getElementById("result").innerHTML = 
+        "<strong>Name: </strong> " + name + "<br>" +
+        "<strong>Email: </strong> " + email + "<br>" +
+        "<strong>Phone: </strong> " + number;
+    }
+
+    
+    
+       
+     
+</script>
+</body>
+
+
+
+
+
+
+
+
+</html>
