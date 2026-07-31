@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    }
+
+    html{
+            scroll-behavior: smooth;
+    }
+
+    body{
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(Green, rgb(232, 211, 211));
+        padding: 10px;
+        margin: 15px auto;
+    }
+
+    header{
+        background-image: url(newouput/Green\ and\ Black\ Matcha\ Milk\ Tea\ Logo.png);
+        text-align: center;
+        background: linear-gradient(Green, rgb(232, 211, 211));
+        
+    
+        
+    }
+    header h1{
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     font-size: 36px;
+     
+    }
+
+    img{
+        width: 230px;
+        height: 230px;
+        border-radius: 100%;
+        box-shadow: 0 5px 4px white;
+    }
+
+    .img1{
+        border-radius: 10px;
+        border: 2px solid green;
+
+    }
+    .img1:hover{
+        transform: translateY(30px);
+    }
+
+    nav{
+        background: rgb(8, 147, 8);
+        text-align: center;
+        padding: 15px;
+        position: sticky;
+        top:0;
+        z-index: 1000;
+    }
+    nav ul,li{
+        display: inline;
+        margin: 0 20px;
+        list-style: none;
+    }
+    nav a{
+        color:white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover{
+        color: darkgreen;
+    }
+     .container{
+        margin: 20px auto;
+        padding: 15px;
+        flex-wrap: wrap;
+        display: flex;
+        gap: 25px;
+
+     }
+
+     .container1{
+        margin:  20px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 25px;
+        padding: 15px;
+     }
+
+     .card1{
+        width: 220px;
+        background: white;
+        overflow: hidden;
+        text-align: center;
+        transition: 0.3s;
+        border-radius: 20px;
+        box-shadow:  0 5px 7px rgb(158, 245, 158);
+     }
+
+     .card1:hover{
+        transition: 2s;
+        transform: translateY(20px);
+     }
+    .card{
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 2px 5px rgb(133, 231, 133);
+        width: 245px auto;
+        padding: 20px;
+        margin: 5px auto;
+        border-radius: 10px;
+        
+    }
+
+    h2{
+        justify-content: center;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .h2{
+        text-align: center;
+    }
+    table{
+        width: 80%;
+        margin: 10px auto;
+        border-collapse: collapse;
+    }
+    table, th, td{
+        border: 2px solid green;
+    }
+
+    .p{
+        color: rgb(16, 165, 16);
+        font-weight: bolder;
+    }
+
+    th{
+        background-color: green;
+        color: white;
+        padding: 15px;
+    }
+
+    td{
+     padding: 15px;
+     text-align: center;
+
+    }
+
+    button{
+        border-radius: 10px;
+        border: 1px solid white;
+        background-color: red;
+        color: white;
+        padding: 20px;
+        margin: 3px auto;
+        transition: transform 0,3s;
+    margin: 10px;
+    }
+    button:hover{
+        transform: scale(1.1);
+    }
+
+    footer{
+        padding: 30px;
+        color: white;
+        background-color: green;
+        text-align: center;
+        font-weight: 20px;
+    }
+
+    input[type=name],
+    input[type=email],
+    input[type=number]{
+        border: 2px solid green;
+        width: 200px;
+        height: 35px;
+        padding: 5px;
+        border-radius: 10px;
+        color: blue;
+        outline: none;
+        
+    }
+
+    .btn{
+        
+        background-color: green;
+    }
+
+    .img1:hover{
+        transform:translateY(30px);
+    
+        transition: 0.1;
+    }
+
+    .img2{
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        padding: 15px;
+        border-radius: 5px;
+    }
+
+    form{
+        text-align: center;
+        
+    }
+
+    .btn1{
+        border-radius: 10px;
+        border: 1px solid white;
+        background-color: blue;
+        color: white;
+        padding: 15px;
+        margin: 3px auto;
+        transition: transform 0,3s;
+
+    }
+
+    .btn1:hover{
+        background: green;
+        transition: transform 0,3s;
+    }
+
+    .btn2{
+        border-radius: 10px;
+        border: 1px solid white;
+        background-color:violet;
+        color: white;
+        padding: 10px;
+        margin: 5px auto;
+        transition: transform 0,3s;
+        width: 80px;
+    }
+
+    .card3{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        gap: 20px;
+        margin: 10px;
+        
+    }
+
+    .btn:hover{
+        background: green;
+        transition: transform 0,3s;
+    }
+
+    .btn2:hover{
+        background: green;
+        transition: transform 0,3s;
+    }
+@media(max-width:768px){
+
+    header{
+        text-align: center;
+        padding:20px;
+    }
+
+    header img{
+        width: 100px;
+        height: 100px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+        position: absolute;
+    }
+
+    nav li{
+        margin: 10px 0;
+    }
+
+    .container1,
+    .containers{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .card,
+     .card1{
+        width: 90%;
+        margin: 15px auto;
+    }
+
+    input,
+    button{
+        width: 100%;
+        margin: 8px 0;
+    }
+
+    h1{
+        font-size: 25px;
+    }
+
+     h2{
+        font-size: 24px;
+    }
+p{
+        font-size: 15px;
+    }
+}
+
+
+
+    
+    </style>
+</head>
+<body>
+<header>
+    <img src="newouput/Green and Black Matcha Milk Tea Logo.png">
+    <h1>Dandan Milktea Shop</h1>
+</header>
+
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="card">
+<h2 id="home">🏠Home</h2>
+<br>
+<h3>👋Welcome to our Milk tea Shop, Where every cup is made with care and every customer is treated like family.</h3>
+<p>🧋Welcome to our Milktea Shop, where every is made with care and quality ingredients.</p>
+<br>
+<p><b>Best Seller</b></p>
+ <button onclick="showMilk()" class="btn1">CLICK HERE</button>
+<p id="milkss"></p>
+</div>
+<br>
+
+<div class="card">
+<h2 id="about">🏢About</h2>
+<h4>🛒Shop History</h4>
+<p>Dandan Milk Tea Shop was estabished in 2026 with goal serving delicious, high-quality, and affordable milk tea to the community. 
+  What started as a small shop ha grown into a favorite destinstion fo students,families,and friends who enjoy refreshing drinks.
+</p><br>
+<h4>🎯Mission</h4>
+<p>To provide refreshing, high-quality milk tea and bevegaes at affordable service in a clean</p>
+<br>
+ 
+<h4>👁️Vision</h4>
+<p>To beacome one of the most trusted and loved milk tea shops</p>
+<br>
+
+<h4>Opening Hour</h4>
+<p>Monday: 9:00 AM - 6:00 PM</p>
+<p>Tuesday: 9:00 AM - 6:00 PM</p>
+<p>Wednesday: 9:00 AM - 6:00 PM</p>
+<p>Thursday: 9:00 AM - 6:00 PM</p>
+</div>
+<br>
+
+<h2 id="menu">Menu</h2>
+
+<div class="container1">
+<div class="card1">
+<img src="newouput/cha.webp" class="img2">
+<p>Matcha</p>
+<p class="p">&#8369 60</p>
+<button onclick="addToCart('Matcha',60)" class="btn2">Add</button>
+</div>
+
+<div class="card1">
+<img src="newouput/chco.webp" class="img2">
+<p>Chocolate</p>
+<p class="p">&#8369 60</p>
+<button onclick="addToCart('Chocolate',60)" class="btn2">Add</button>
+</div>
+
+<div class="card1">
+<img src="newouput/vanila.webp" class="img2">
+<p>Vanila</p>
+<p class="p">&#8369 100</p>
+<button onclick="addToCart('Vanila',100)" class="btn2">Add</button>
+</div>
+
+<div class="card1">
+<img src="newouput/taro.webp" class="img2">
+<p>Taro</p>
+<p class="p">&#8369 80</p>
+<button onclick="addToCart('Taro',80)" class="btn2">Add</button>
+</div>
+
+<div class="card1">
+<img src="newouput/straberry.webp" class="img2">
+<p>Straberry</p>
+<p class="p">&#8369 90</p>
+<button onclick="addToCart('Straberry',90)" class="btn2">Add</button>
+</div>
+
+<div class="card1">
+<img src="newouput/cokkies.jpg" class="img2">
+<p>Cookies</p>
+<p class="p">&#8369 90</p>
+<button onclick="addToCart('Cookies',90)" class="btn2">Add</button>
+</div>
+
+
+
+<div class="card1">
+<img src="newouput/mango.jfif" class="img2">
+<p>Mango</p>
+<p class="p">&#8369 120</p>
+<button onclick="addToCart('Mango',120)" class="btn2" class="btn2">Add</button>
+</div>
+
+<div class="card1">
+<img src="newouput/caramel.jfif" class="img2">
+<p>Caramel Fudge</p>
+<p class="p">&#8369 110</p>
+<button onclick="addToCart('Caramel Fudge',110)" class="btn2">Add</button>
+</div>
+
+
+
+</div>
+
+<div class="card3">
+<h4>Flavor</h4>
+<div id="milkk"></div>
+<br>
+
+<h4>Total: &#8369<span id="total"></span></h4>
+</div>
+
+
+
+
+
+</div>
+<div class="card">
+<h2 class="h2" id="gallery">🪷Gallery</h2>
+<br>
+<h2>
+<img src="newouput/cha.webp" class="img1">
+
+<img src="newouput/gege.webp" class="img1">
+
+<img src="newouput/bebe.webp" class="img1">
+
+<img src="newouput/taro.webp" class="img1">
+
+<img src="newouput/hehe.webp" class="img1">
+
+<img src="newouput/vanila.webp" class="img1">
+
+<img src="newouput/straberry.webp" class="img1">
+
+<img src="newouput/hihi.webp" class="img1">
+
+<img src="newouput/cokkies.jpg" class="img1">
+
+<img src="newouput/caramel.jfif" class="img1">
+
+<img src="newouput/chco.webp" class="img1">
+
+<img src="newouput/mango.jfif" class="img1">
+</h2>
+</div>
+
+<section class="containers">
+<br>
+<form>
+<div class="card">
+<h2 id="contact">📞Contact</h2>
+<br>
+<input type="name" id="name" placeholder="Please Enter Your Name..." required><br><br>
+
+<input type="email" id="email" placeholder="Enter Email..." required><br><br>
+
+<input type="number" id="number" placeholder="Enter Number..." required><br><br>
+<button onclick="textName()">Save</button>
+<button onclick="nameText()" class="btn">Load</button>
+
+<p id="result"></p>
+</form>
+
+</div>
+</section>
+</section>
+<br>
+<footer>&copy;Milktea Shop.2026</footer>
+
+
+<script>
+
+    function showMilk(){
+
+let milks = [
+
+    "Taro",
+    "Straberry",
+    "Matcha",
+    "Cookies",
+    "Chocolate",
+    "Mango"
+
+];
+
+let milk = "";
+
+for ( let i = 1; i < milks.length; i++){
+
+    milk += "👌 " + i + " : " + milks[i] + "<br>";
+
+}
+
+document.getElementById("milkss").innerHTML = milk;
+
+}
+
+
+
+
+    function textName(){
+        let name = document.getElementById("name").value;
+        let email = document.getElementById("email").value;
+        let number = document.getElementById("number").value;
+
+        localStorage.setItem("name", name);
+        localStorage.setItem("email", email);
+        localStorage.setItem("number", number);
+
+        alert("Saved")
+        
+
+    }
+
+
+
+
+    function nameText(){
+        let name = localStorage.getItem("name");
+        let email = localStorage.getItem("email");
+        let number = localStorage.getItem("number");
+    
+        document.getElementById("result").innerHTML = 
+        "<strong>Name: </strong> " + name + "<br>" +
+        "<strong>Email: </strong> " + email + "<br>" +
+        "<strong>Phone: </strong> " + number;
+    }
+
+    
+    let total = 0;
+
+function addToCart(product, price) {
+    let item = document.createElement("p");
+    item.textContent = `${product} - ₱${price}`;
+
+    alert("Successfully Added✔️");
+
+    document.getElementById("milkk").appendChild(item);
+
+    total += price;
+    document.getElementById("total").textContent = total;
+}
+       
+     
+</script>
+</body>
+
+
+
+
+
+
+
+
+</html>

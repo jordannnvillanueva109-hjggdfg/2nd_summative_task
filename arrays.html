@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+        .card{
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 2px 5px rgb(133, 231, 133);
+        width: 250px;
+        padding: 20px;
+        margin: 5px auto;
+        }
+
+        button{
+            border:1px solid white;
+            padding: 10px;
+            border-radius: 8px;
+            background-color: blueviolet;
+            color: white;
+    
+        }
+    </style>
+</head>
+<body>
+<section class="container">
+<div class="card">
+<button onclick="showFruits()">CLICK HERE</button>
+<h2>Favorite Fruits</h2>
+<p id="resultFruits"></p>
+</div>
+
+<div class="card">
+<h2>Favorite Students</h2>
+<p id="resultstu"></p>
+</div>
+
+<div class="card">
+<input type="number" id="lrn" placeholder="Enter lrn">
+<button onclick="showName()">Submit</button>
+
+<p id="result"></p>
+</div>
+
+<div class="card">
+<input type="number" id="lrn" placeholder="Enter lrn">
+<button onclick="showLrn()">Submit</button>
+
+<p id="resultss"></p>
+</div>
+
+<div class="card">
+<input type="number" id="lrn" placeholder="Enter lrn">
+<button onclick="showMo()">Show</button>
+
+<p id="resultss"></p>
+</div>
+<script>
+
+function showFruits(){
+
+let fruits = [
+
+    "Apple",
+    "Banana",
+    "Melon",
+    "Orande"
+
+];
+
+let text = "";
+
+for ( let i = 1; i < fruits.length; i++){
+
+    text += "Fav Fruits " + i + " : " + fruits[i] + "<br>";
+
+}
+
+document.getElementById("resultFruits").innerHTML = text;
+
+}
+
+
+
+
+let student = [
+    "Renz",
+    "Jordan",
+    "Cholo",
+];
+
+student.push("Dandan");
+console.log(student[0])
+console.log(student[1])
+console.log(student[2])
+document.getElementById("resultstu").innerHTML = student;
+
+function showLrn(){
+let students = [
+"jordan",
+"Renz",
+"JOnas",
+];
+ 
+
+
+document.getElementById("resulLRN").innerHTML = students;
+
+}
+
+
+
+
+function showName() {
+    let code = document.getElementById("lrn").value;
+    let name = "";
+
+    if (code == "111") {
+        name = "Cholo";
+    }
+     else if (code == "222") {
+        name = "Renz";
+    }
+     else if (code == "333") {
+        name = "Jordan";
+    } 
+    else {
+        name = "lrn not found!";
+    }
+
+    document.getElementById("result").innerHTML = name;
+}
+</script>
+</section>
+</html>
